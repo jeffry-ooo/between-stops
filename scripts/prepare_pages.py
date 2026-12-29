@@ -26,6 +26,7 @@ def main():
         if not data.get("loops"):
             raise ValueError(f"No routes in {name}")
         files.append(name)
+    files.extend(str(p.relative_to(SOURCE)) for p in sorted((SOURCE / "city-art").glob("*.webp")))
     # Validate before replacing the local build directory.
     for name in files:
         if not (SOURCE / name).is_file():
@@ -34,6 +35,7 @@ def main():
         shutil.rmtree(OUTPUT)
     OUTPUT.mkdir()
     for name in files:
+        (OUTPUT / name).parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(SOURCE / name, OUTPUT / name)
     (OUTPUT / ".nojekyll").touch()
     print(f"Prepared {len(files)} public files in {OUTPUT}")

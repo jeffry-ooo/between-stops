@@ -1,7 +1,7 @@
 /* Sightseeing by Bus — Antwerp
    Reads routes.json (produced by scripts/build_routes.py) and draws it. */
 
-const LOOP_COLORS = ['#d6336c', '#1c7ed6', '#f08c00'];
+const LOOP_COLORS = ['#6248e9', '#087d83', '#a94d19', '#a02c64'];
 
 const CAT_GLYPH = {
   museum: '\u{1F3DB}', church: '†', park: '\u{1F332}', castle: '\u{1F3F0}',
@@ -111,6 +111,7 @@ function drawLoop(i) {
   active = i;
   const loop = DATA.loops[i];
   const color = LOOP_COLORS[i % LOOP_COLORS.length];
+  $('legend').style.setProperty('--route-color', color);
 
   layer.clearLayers();
   poiMarkers.clear();
@@ -347,7 +348,8 @@ async function loadCity(slug) {
   history.replaceState(null, '', `?city=${slug}`);
 
   const c = DATA.city;
-  document.title = `Sightseeing by Bus — ${c.name}`;
+  document.title = `${c.name} — Between Stops`;
+  $('cityTitle').textContent = c.name;
   $('brandSub').textContent = `${c.name}, on one ordinary ticket`;
   $('pitch').innerHTML =
     `A hop-on-hop-off tour costs about <strong>&euro;${c.tour_price_eur}</strong>. These are ` +
