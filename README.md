@@ -233,8 +233,9 @@ with its nearest bus stop and can plot them on the map in grey.
 
 ## Site
 
-The public site uses the Between Stops open-atlas visual identity: paper and
-ink, ultraviolet, signal lime, and city-specific dithered illustrations.
+The public site uses the Between Stops quiet-atlas visual identity: warm
+neutral surfaces, light typography, and gradient-tinted city-specific dithered
+illustrations.
 The artwork in `site/city-art/` is generated editorial illustration, not
 photography or a geographically accurate depiction. The images are bundled
 locally as WebP; the gallery needs no external image service. Add a city image

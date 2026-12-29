@@ -1,9 +1,9 @@
 /* The manifest remains the source of truth for availability and route counts. */
 const ART = {
-  barcelona: 'lime', budapest: 'lavender', copenhagen: 'mint', dublin: 'peach',
-  krakow: 'peach', london: 'lavender', madrid: 'lime', munich: 'mint',
-  paris: 'mint', porto: 'peach', prague: 'lavender', rome: 'lime',
-  stockholm: 'lavender', antwerp: 'peach', amsterdam: 'mint', florence: 'lime'
+  barcelona: 'amber', budapest: 'lavender', copenhagen: 'mint', dublin: 'peach',
+  krakow: 'peach', london: 'lavender', madrid: 'amber', munich: 'mint',
+  paris: 'mint', porto: 'peach', prague: 'lavender', rome: 'amber',
+  stockholm: 'lavender', antwerp: 'peach', amsterdam: 'mint', florence: 'amber'
 };
 
 function esc(s) {
