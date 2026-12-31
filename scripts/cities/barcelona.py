@@ -17,8 +17,7 @@ CITY = {
     # Ciutat Vella, Eixample, Gràcia/Park Güell, Montjuïc, Barceloneta, Les Corts
     "bbox": (41.35, 2.11, 41.43, 2.22),
     "gtfs_mirror": (
-        "https://storage.googleapis.com/mdb-latest/"
-        "es-barcelona-transports-metropolitans-de-barcelona-tmb-gtfs-2359.zip"
+        "https://files.mobilitydatabase.org/mdb-2359/latest.zip"
     ),
     "gtfs_official": {
         "portal": "https://developer.tmb.cat",
