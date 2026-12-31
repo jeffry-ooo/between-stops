@@ -10,15 +10,15 @@
  },
  "generated_from": {
   "gtfs_publisher": "TMB",
-  "gtfs_version": "084410042026002",
-  "gtfs_valid_from": "20260410",
-  "gtfs_valid_to": "20261205",
+  "gtfs_version": "164929122026002",
+  "gtfs_valid_from": "20261229",
+  "gtfs_valid_to": "20270825",
   "pois": "OpenStreetMap via Overpass API (ODbL)",
-  "refreshed_at": "2026-11-29T11:59:55+00:00",
-  "gtfs_source": "https://storage.googleapis.com/mdb-latest/es-barcelona-transports-metropolitans-de-barcelona-tmb-gtfs-2359.zip",
-  "gtfs_sha256": "9ee7bae4e3ad8ba3d70b804f44894d386082192f074c6dc277b05c4bd1929dcb",
-  "service_window_start": "2026-11-29",
-  "service_window_end": "2026-12-05"
+  "refreshed_at": "2026-12-31T09:36:02+00:00",
+  "gtfs_source": "https://files.mobilitydatabase.org/mdb-2359/latest.zip",
+  "gtfs_sha256": "b3a4d246bfa330d8a1d9d7a8be6fb98a0486d87220432e501d0bd94dde7c4714",
+  "service_window_start": "2026-12-31",
+  "service_window_end": "2027-01-06"
  },
  "bbox": {
   "south": 41.35,
@@ -31,11 +31,11 @@
  "min_trips_per_day": 70,
  "scoring": "score = sum of POI weights (must-see sights count 2.5x) + 1.5 x distinct 700 m district cells those POIs fall in, so both geographic spread and headline sights can outrank raw count",
  "stats": {
-  "bus_routes": 105,
-  "bbox_stops": 2185,
-  "bbox_bus_stops": 1636,
+  "bus_routes": 103,
+  "bbox_stops": 2191,
+  "bbox_bus_stops": 1623,
   "pois_total": 45,
-  "pois_bus_reachable": 43
+  "pois_bus_reachable": 42
  },
  "all_pois": [
   {
@@ -349,8 +349,8 @@
    "lon": 2.176427,
    "wikidata": "Q1286354",
    "website": "https://www.mmb.cat/",
-   "nearest_stop_m": 59,
-   "nearest_bus_stop_m": 59,
+   "nearest_stop_m": 84,
+   "nearest_bus_stop_m": 84,
    "bus_reachable": true
   },
   {
@@ -635,7 +635,7 @@
    "wikidata": "Q48435",
    "website": "https://sagradafamilia.org/",
    "nearest_stop_m": 66,
-   "nearest_bus_stop_m": 147,
+   "nearest_bus_stop_m": 153,
    "bus_reachable": true
   },
   {
@@ -680,8 +680,8 @@
    "wikidata": "Q1189293",
    "website": "https://tibidabo.salesianos.edu/",
    "nearest_stop_m": 64,
-   "nearest_bus_stop_m": 64,
-   "bus_reachable": true
+   "nearest_bus_stop_m": 1061,
+   "bus_reachable": false
   },
   {
    "id": "way/106403806",
@@ -730,6 +730,14 @@
    "lat": 41.413395,
    "lon": 2.153049,
    "nearest_bus_stop_m": 401
+  },
+  {
+   "name": "Tibidabo — Sagrat Cor",
+   "description": "The church crowning the city's highest hill, beside a working 1901 funfair.",
+   "category": "church",
+   "lat": 41.422088,
+   "lon": 2.118751,
+   "nearest_bus_stop_m": 1061
   }
  ],
  "ranking": [
@@ -738,7 +746,7 @@
    "variants": [
     "59"
    ],
-   "trips_per_day": 139.6,
+   "trips_per_day": 110.0,
    "frequent_enough": true,
    "score": 36.5,
    "poi_count": 17,
@@ -771,14 +779,14 @@
    "variants": [
     "120"
    ],
-   "trips_per_day": 39.1,
+   "trips_per_day": 36.3,
    "frequent_enough": false,
    "score": 33.0,
    "poi_count": 15,
    "must_see_count": 5,
    "districts": 7,
    "spread_km": 2.08,
-   "bbox_stops": 37,
+   "bbox_stops": 36,
    "pois": [
     "Arc de Triomf",
     "Barcelona Cathedral",
@@ -802,7 +810,7 @@
    "variants": [
     "47"
    ],
-   "trips_per_day": 175.6,
+   "trips_per_day": 143.6,
    "frequent_enough": true,
    "score": 30.0,
    "poi_count": 12,
@@ -830,14 +838,14 @@
    "variants": [
     "V17"
    ],
-   "trips_per_day": 141.6,
+   "trips_per_day": 113.6,
    "frequent_enough": true,
    "score": 27.5,
    "poi_count": 11,
    "must_see_count": 5,
    "districts": 6,
    "spread_km": 3.43,
-   "bbox_stops": 65,
+   "bbox_stops": 59,
    "pois": [
     "Arc de Triomf",
     "Casa Amatller",
@@ -857,7 +865,7 @@
    "variants": [
     "V15"
    ],
-   "trips_per_day": 162.9,
+   "trips_per_day": 122.9,
    "frequent_enough": true,
    "score": 27.5,
    "poi_count": 11,
@@ -884,7 +892,7 @@
    "variants": [
     "H16"
    ],
-   "trips_per_day": 211.7,
+   "trips_per_day": 164.0,
    "frequent_enough": true,
    "score": 26.0,
    "poi_count": 11,
@@ -911,14 +919,14 @@
    "variants": [
     "D50"
    ],
-   "trips_per_day": 189.6,
+   "trips_per_day": 149.0,
    "frequent_enough": true,
    "score": 20.0,
    "poi_count": 8,
    "must_see_count": 2,
    "districts": 6,
    "spread_km": 2.95,
-   "bbox_stops": 53,
+   "bbox_stops": 52,
    "pois": [
     "Arc de Triomf",
     "CCCB",
@@ -935,7 +943,7 @@
    "variants": [
     "55"
    ],
-   "trips_per_day": 133.0,
+   "trips_per_day": 90.9,
    "frequent_enough": true,
    "score": 19.5,
    "poi_count": 9,
@@ -960,7 +968,7 @@
    "variants": [
     "150"
    ],
-   "trips_per_day": 120.9,
+   "trips_per_day": 123.7,
    "frequent_enough": true,
    "score": 19.5,
    "poi_count": 9,
@@ -985,14 +993,14 @@
    "variants": [
     "19"
    ],
-   "trips_per_day": 128.7,
+   "trips_per_day": 103.4,
    "frequent_enough": true,
    "score": 15.5,
    "poi_count": 5,
    "must_see_count": 2,
    "districts": 5,
    "spread_km": 1.88,
-   "bbox_stops": 63,
+   "bbox_stops": 68,
    "pois": [
     "Arc de Triomf",
     "Palau de la Música Catalana",
@@ -1006,7 +1014,7 @@
    "variants": [
     "13"
    ],
-   "trips_per_day": 67.3,
+   "trips_per_day": 46.4,
    "frequent_enough": false,
    "score": 15.5,
    "poi_count": 8,
@@ -1030,14 +1038,14 @@
    "variants": [
     "D20"
    ],
-   "trips_per_day": 246.1,
+   "trips_per_day": 199.9,
    "frequent_enough": true,
    "score": 15.0,
    "poi_count": 6,
    "must_see_count": 1,
    "districts": 5,
    "spread_km": 3.72,
-   "bbox_stops": 77,
+   "bbox_stops": 59,
    "pois": [
     "Arenas de Barcelona",
     "Barceloneta Beach",
@@ -1052,14 +1060,14 @@
    "variants": [
     "22"
    ],
-   "trips_per_day": 249.7,
+   "trips_per_day": 204.0,
    "frequent_enough": true,
    "score": 15.0,
    "poi_count": 6,
    "must_see_count": 2,
    "districts": 4,
    "spread_km": 2.45,
-   "bbox_stops": 47,
+   "bbox_stops": 42,
    "pois": [
     "Casa Amatller",
     "Casa Batlló",
@@ -1074,14 +1082,14 @@
    "variants": [
     "24"
    ],
-   "trips_per_day": 270.9,
+   "trips_per_day": 216.6,
    "frequent_enough": true,
    "score": 15.0,
    "poi_count": 6,
    "must_see_count": 2,
    "districts": 4,
    "spread_km": 2.45,
-   "bbox_stops": 49,
+   "bbox_stops": 44,
    "pois": [
     "Casa Amatller",
     "Casa Batlló",
@@ -1096,14 +1104,14 @@
    "variants": [
     "H14"
    ],
-   "trips_per_day": 162.0,
+   "trips_per_day": 122.7,
    "frequent_enough": true,
    "score": 14.5,
    "poi_count": 7,
    "must_see_count": 2,
    "districts": 3,
    "spread_km": 3.3,
-   "bbox_stops": 46,
+   "bbox_stops": 45,
    "pois": [
     "Columbus Monument",
     "El Born CCM",
@@ -1121,10 +1129,10 @@
    "variants": [
     "59"
    ],
-   "trips_per_day": 139.6,
+   "trips_per_day": 110.0,
    "route_id": "2.59.2860",
-   "shape_id": "2.59.84.1.1",
-   "trip_id": "2.59.84.3228347.2860",
+   "shape_id": "2.59.61.1.1",
+   "trip_id": "2.59.61.3457800.2860",
    "headsign": "Pl. Reina Maria Cristina",
    "long_name": "Poblenou / Pl. Reina Maria Cristina",
    "color": "#DA291C",
@@ -2879,10 +2887,10 @@
    "variants": [
     "150"
    ],
-   "trips_per_day": 120.9,
+   "trips_per_day": 123.7,
    "route_id": "2.150.2993",
-   "shape_id": "2.150.66.1.1",
-   "trip_id": "2.150.66.3177319.2993",
+   "shape_id": "2.150.50.1.1",
+   "trip_id": "2.150.50.3471305.2993",
    "headsign": "Castell de Montjuïc",
    "long_name": "Pl. Espanya / Castell de Montjuïc",
    "color": "#DA291C",
@@ -4692,10 +4700,10 @@
    "variants": [
     "V17"
    ],
-   "trips_per_day": 141.6,
+   "trips_per_day": 113.6,
    "route_id": "2.217.3080",
-   "shape_id": "2.217.113.1.2",
-   "trip_id": "2.217.113.3191539.3080",
+   "shape_id": "2.217.76.1.2",
+   "trip_id": "2.217.76.3543437.3080",
    "headsign": "Port Vell",
    "long_name": "Port Vell / Vall d'Hebron",
    "color": "#6AB023",
@@ -6970,10 +6978,10 @@
    "variants": [
     "D50"
    ],
-   "trips_per_day": 189.6,
+   "trips_per_day": 149.0,
    "route_id": "2.250.3051",
-   "shape_id": "2.250.133.1.2",
-   "trip_id": "2.250.133.3185084.3051",
+   "shape_id": "2.250.92.1.2",
+   "trip_id": "2.250.92.3454511.3051",
    "headsign": "Paral·lel",
    "long_name": "Paral·lel / Ciutat Meridiana",
    "color": "#93107E",
@@ -7032,10 +7040,10 @@
      "pois": []
     },
     {
-     "stop_id": "2.233.674421",
+     "stop_id": "2.233.701119",
      "stop_name": "Sant Antoni Maria Claret - Independència",
-     "lat": 41.413257,
-     "lon": 2.176982,
+     "lat": 41.413325,
+     "lon": 2.177072,
      "pois": []
     },
     {
@@ -7067,14 +7075,14 @@
      "pois": []
     },
     {
-     "stop_id": "2.1297.689817",
+     "stop_id": "2.1297.701127",
      "stop_name": "Mallorca - Marina",
-     "lat": 41.403954,
-     "lon": 2.175937,
+     "lat": 41.403993,
+     "lon": 2.175997,
      "pois": [
       {
        "name": "Sagrada Família",
-       "walk_m": 147,
+       "walk_m": 153,
        "description": "Gaudí's unfinished basilica — a forest of stone columns under stained glass, topped out in 2026.",
        "category": "church",
        "lat": 41.403505,
@@ -7112,7 +7120,7 @@
     },
     {
      "stop_id": "2.3241.693540",
-     "stop_name": "Pg de St Joan - Ausiàs March",
+     "stop_name": "Pg de St Joan - Ausiàs Marc",
      "lat": 41.392401,
      "lon": 2.178678,
      "pois": [
