@@ -14,7 +14,7 @@
   "gtfs_valid_from": "20261229",
   "gtfs_valid_to": "20270825",
   "pois": "OpenStreetMap via Overpass API (ODbL)",
-  "refreshed_at": "2026-12-31T09:36:02+00:00",
+  "refreshed_at": "2026-12-31T11:02:27+00:00",
   "gtfs_source": "https://files.mobilitydatabase.org/mdb-2359/latest.zip",
   "gtfs_sha256": "b3a4d246bfa330d8a1d9d7a8be6fb98a0486d87220432e501d0bd94dde7c4714",
   "service_window_start": "2026-12-31",
