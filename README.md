@@ -233,6 +233,16 @@ with its nearest bus stop and can plot them on the map in grey.
 
 ## Site
 
+The public site uses the Between Stops quiet-atlas visual identity: warm
+neutral surfaces, light typography, and gradient-tinted city-specific dithered
+illustrations.
+The artwork in `site/city-art/` is generated editorial illustration, not
+photography or a geographically accurate depiction. The images are bundled
+locally as WebP; the gallery needs no external image service. Add a city image
+using its manifest slug and register its accent in `site/gallery.js`.
+Cities without artwork receive a neutral patterned fallback; availability
+continues to come exclusively from the generated manifest.
+
 `site/` — `index.html` + `styles.css` + `app.js` + generated `routes.<city>.json` and
 `cities.json`. Leaflet 1.9.4 from cdnjs, OSM tiles, no key, no build step, no framework.
 

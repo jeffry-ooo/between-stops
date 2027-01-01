@@ -6,18 +6,19 @@
 <title>Sightseeing by Bus</title>
 <meta name="description" content="See a city's must-visit sights from ordinary public buses — one regular ticket, no hop-on-hop-off tour.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
 
 <div class="site-shell">
 <header class="topnav">
-  <a class="topnav-brand" href="index.html">PTT</a>
+  <a class="topnav-brand" href="index.html"><span class="wordmark-symbol" aria-hidden="true">↗</span> between<span class="wordmark-dash">–</span>stops</a>
   <nav class="topnav-links">
     <a href="index.html" aria-current="page">Cities</a>
     <a href="about.html">About</a>
     <a href="support.html">Support</a>
     <a href="contact.html">Contact</a>
+    <a class="source-link" href="https://github.com/jeffry-ooo/between-stops">GitHub <span aria-hidden="true">↗</span></a>
   </nav>
 </header>
 
@@ -34,7 +35,7 @@
           </svg>
         </span>
         <div>
-          <h1>Sightseeing by Bus</h1>
+          <h1 id="cityTitle">City guide</h1>
           <p class="brand-sub" id="brandSub">on one ordinary ticket</p>
         </div>
       </div>
@@ -80,6 +81,6 @@
 <div class="loading" id="loading"><span class="spinner"></span> Loading routes…</div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
