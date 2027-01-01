@@ -14,11 +14,11 @@
   "gtfs_valid_from": "20261229",
   "gtfs_valid_to": "20270825",
   "pois": "OpenStreetMap via Overpass API (ODbL)",
-  "refreshed_at": "2026-12-31T11:02:27+00:00",
+  "refreshed_at": "2027-01-01T11:11:03+00:00",
   "gtfs_source": "https://files.mobilitydatabase.org/mdb-2359/latest.zip",
   "gtfs_sha256": "b3a4d246bfa330d8a1d9d7a8be6fb98a0486d87220432e501d0bd94dde7c4714",
-  "service_window_start": "2026-12-31",
-  "service_window_end": "2027-01-06"
+  "service_window_start": "2027-01-01",
+  "service_window_end": "2027-01-07"
  },
  "bbox": {
   "south": 41.35,
@@ -746,7 +746,7 @@
    "variants": [
     "59"
    ],
-   "trips_per_day": 110.0,
+   "trips_per_day": 110.7,
    "frequent_enough": true,
    "score": 36.5,
    "poi_count": 17,
@@ -810,7 +810,7 @@
    "variants": [
     "47"
    ],
-   "trips_per_day": 143.6,
+   "trips_per_day": 142.4,
    "frequent_enough": true,
    "score": 30.0,
    "poi_count": 12,
@@ -838,7 +838,7 @@
    "variants": [
     "V17"
    ],
-   "trips_per_day": 113.6,
+   "trips_per_day": 112.6,
    "frequent_enough": true,
    "score": 27.5,
    "poi_count": 11,
@@ -892,7 +892,7 @@
    "variants": [
     "H16"
    ],
-   "trips_per_day": 164.0,
+   "trips_per_day": 169.9,
    "frequent_enough": true,
    "score": 26.0,
    "poi_count": 11,
@@ -943,7 +943,7 @@
    "variants": [
     "55"
    ],
-   "trips_per_day": 90.9,
+   "trips_per_day": 93.6,
    "frequent_enough": true,
    "score": 19.5,
    "poi_count": 9,
@@ -993,7 +993,7 @@
    "variants": [
     "19"
    ],
-   "trips_per_day": 103.4,
+   "trips_per_day": 106.7,
    "frequent_enough": true,
    "score": 15.5,
    "poi_count": 5,
@@ -1038,7 +1038,7 @@
    "variants": [
     "D20"
    ],
-   "trips_per_day": 199.9,
+   "trips_per_day": 201.7,
    "frequent_enough": true,
    "score": 15.0,
    "poi_count": 6,
@@ -1060,7 +1060,7 @@
    "variants": [
     "22"
    ],
-   "trips_per_day": 204.0,
+   "trips_per_day": 206.3,
    "frequent_enough": true,
    "score": 15.0,
    "poi_count": 6,
@@ -1082,7 +1082,7 @@
    "variants": [
     "24"
    ],
-   "trips_per_day": 216.6,
+   "trips_per_day": 218.7,
    "frequent_enough": true,
    "score": 15.0,
    "poi_count": 6,
@@ -1104,7 +1104,7 @@
    "variants": [
     "H14"
    ],
-   "trips_per_day": 122.7,
+   "trips_per_day": 125.3,
    "frequent_enough": true,
    "score": 14.5,
    "poi_count": 7,
@@ -1129,7 +1129,7 @@
    "variants": [
     "59"
    ],
-   "trips_per_day": 110.0,
+   "trips_per_day": 110.7,
    "route_id": "2.59.2860",
    "shape_id": "2.59.61.1.1",
    "trip_id": "2.59.61.3457800.2860",
@@ -4700,7 +4700,7 @@
    "variants": [
     "V17"
    ],
-   "trips_per_day": 113.6,
+   "trips_per_day": 112.6,
    "route_id": "2.217.3080",
    "shape_id": "2.217.76.1.2",
    "trip_id": "2.217.76.3543437.3080",
